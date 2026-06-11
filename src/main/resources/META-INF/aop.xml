@@ -1,0 +1,8 @@
+<aspectj>
+    <aspects>
+        <aspect name="org.example.berry.aspect.LogTimeAspect"/>
+        <weaver options="-verbose -showWeaveInfo">
+            <include within="org.example..*"/>
+        </weaver>
+    </aspects>
+</aspectj>
